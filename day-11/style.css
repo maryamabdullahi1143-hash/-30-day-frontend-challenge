@@ -1,0 +1,16 @@
+#title { color: red; }
+h1 { color: blue; }
+.heading { color: green; }
+.heading { color: brown; }
+body {
+     color: teal;
+    font-family: Arial, sans-serif;
+    border: 2px solid black;    /* this is the new line */
+}
+/* Specificity scores (inline, ID, class, element)
+   p            = 0,0,0,1
+   .card        =0,0,1,0
+   #main-title  =0,1,0,0
+   nav a        =0,0,1,1
+   nav a:hover  =0,0,0,2
+*/
